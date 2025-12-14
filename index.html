@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modevo</title>
+    <link href="src/output.css" rel="stylesheet" />
+    <!-- google fonts start -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- google fonts end -->
+    <!-- font awesome start -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- font awesome end -->
+  </head>
+  <body>
+    <!-- navbar section start -->
+    <section>
+      <div class="max-w-[1320px] m-auto">
+        <div class="flex justify-between items-center py-[30px] px-5 md:px-0">
+          <div class="">
+            <img src="img/modevologo.png" alt="modevologo.png" />
+          </div>
+          <div class="">
+            <ul
+              class="hidden md:flex gap-x-8 text-[14px] font-jost font-medium"
+            >
+              <li><a href="">HOME</a></li>
+              <li><a href="">SHOP</a></li>
+              <li><a href="">PRODUCT</a></li>
+              <li><a href="">PAGES</a></li>
+              <li><a href="">BLOG</a></li>
+            </ul>
+          </div>
+          <div class="">
+            <div class="flex gap-x-4 text-[#757575] text-[20px]">
+              <i class="fa-classic fa-solid fa-magnifying-glass"></i>
+              <i class="fa-classic fa-regular fa-user"></i>
+              <i class="fa-classic fa-regular fa-heart"></i>
+              <i class="fa-solid fa-bag-shopping"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- navbar section end -->
+     <!-- search section start -->
+      <section>
+        <div class="max-w-[1320px] mx-auto ">
+       <div class="lg:flex mt-3 mb-8 items-center lg:mx-0 mx-3">
+      <div class="lg:w-1/5 w-full">
+         <div class="flex mb-4 lg:mb-0 lg:justify-start justify-between items-center lg:gap-x-4 gap-x-1">
+         <div class="bg-[#F3F3F3] lg:h-10 h-5 w-5 cursor-pointer lg:w-10 flex justify-center items-center">
+            <i class="fa-solid fa-bars lg:text-[18px] text-[12px]"></i>
+        </div>
+        <div class="bg-[#F3F3F3] lg:py-2.5 py-1 pl-2 pr-1 lg:pl-5 lg:pr-2.5">
+            <select class="pr-1 text-[#110D0A] cursor-pointer font-medium  lg:text-[16px] text-[10px] outline-0" name="" id="">
+                <option class="text-[#110D0A] lg:font-medium lg:text-[16px] text-[10px]" value="">All DEPARTMENTS</option>
+            </select>
+        </div>
+       </div>
+      </div>
+      <div class="lg:w-4/5 w-full">
+        <div class="relative flex items-center">
+            <input class="lg:py-[9px] py-[5px] pl-5 w-[90%] lg:text-[16px] text-[12px] outline-0 border-2 border-[#E7E7E7]" type="text" placeholder="Search...">
+            <select name="" id="" class="absolute cursor-pointer text-[#757575]  top-0 lg:mt-[10px] mt-[6px] outline-0 lg:right-27 right-11 lg:pl-5 pl-2 pr-1 border-l-2 border-[#757575] lg:text-[16px] text-[12px]">
+                <option class="text-[#757575] lg:text-[16px] text-[12px]" value="">All Category</option>
+            </select>
+            <h5 class="lg:px-[38px] lg:py-[10px] px-[10px] py-[3.5px] bg-black cursor-pointer">
+                <i class="fa-solid fa-magnifying-glass lg:text-[22px] text-[16px] font-normal text-white"></i>
+            </h5>
+        </div>
+      </div>
+       </div>
+   </div>
+      </section>
+     <!-- search section end -->
+       <!--  -->
+       <!-- 🔹 Banner Section -->
+  <div class="max-w-[1280px] mx-auto px-4 py-10 grid grid-cols-1 md:grid-cols-2 gap-6">
+    
+    <!-- Left Card -->
+    <div class="relative bg-cover bg-center h-[300px] sm:h-[340px] lg:h-[400px] flex items-center justify-start p-6 sm:p-8 rounded-xl overflow-hidden"
+         style="background-image: url('./src/assets/img one.png')">
+      <div class="bg-white/70 backdrop-blur-sm p-6 sm:p-8 max-w-[250px] rounded-lg">
+        <p class="text-xs sm:text-sm text-gray-600 uppercase">Sale up to 25%</p>
+        <h2 class="text-xl sm:text-2xl font-bold text-gray-900 mt-2 leading-snug">
+          It’s In The Bag:<br>Limited Deals
+        </h2>
+        <button class="mt-4 bg-black text-white px-4 sm:px-5 py-2 text-xs sm:text-sm font-semibold hover:bg-gray-800 transition">
+          Shop Now
+        </button>
+      </div>
+    </div>
+
+    <!-- Right Card -->
+    <div class="relative bg-cover bg-center h-[300px] sm:h-[340px] lg:h-[400px] flex items-center justify-start p-6 sm:p-8 rounded-xl overflow-hidden"
+         style="background-image: url('./src/assets/img two.png')">
+      <div class="bg-white/70 backdrop-blur-sm p-6 sm:p-8 max-w-[250px] rounded-lg">
+        <p class="text-xs sm:text-sm text-gray-600 uppercase">Sale up to 25%</p>
+        <h2 class="text-xl sm:text-2xl font-bold text-gray-900 mt-2 leading-snug">
+          Make A Statement<br>This Season
+        </h2>
+        <button class="mt-4 bg-black text-white px-4 sm:px-5 py-2 text-xs sm:text-sm font-semibold hover:bg-gray-800 transition">
+          Shop Now
+        </button>
+      </div>
+    </div>
+
+  </div>
+   <!-- 🔹 Features Section -->
+  <section class="max-w-[1280px] mx-auto px-4 sm:px-6 py-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 text-center">
+    
+    <!-- Free Shipping -->
+    <div class="group flex flex-col items-center space-y-3 p-6 border rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-2 bg-white">
+      <img src="./src/assets/truck.png" alt="Free Shipping" class="w-12 sm:w-14 group-hover:scale-110 transition-transform duration-300">
+      <h3 class="text-base sm:text-lg font-semibold">Free Shipping</h3>
+      <p class="text-gray-600 text-sm sm:text-base">For all Orders Over $100</p>
+    </div>
+
+    <!-- Secured Payment -->
+    <div class="group flex flex-col items-center space-y-3 p-6 border rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-2 bg-white">
+      <img src="./src/assets/credit.png" alt="Secured Payment" class="w-12 sm:w-14 group-hover:scale-110 transition-transform duration-300">
+      <h3 class="text-base sm:text-lg font-semibold">Secured Payment</h3>
+      <p class="text-gray-600 text-sm sm:text-base">Payment Cards Accepted</p>
+    </div>
+
+    <!-- 30 Days Returns -->
+    <div class="group flex flex-col items-center space-y-3 p-6 border rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-2 bg-white">
+      <img src="./src/assets/gift.png" alt="30 Days Returns" class="w-12 sm:w-14 group-hover:scale-110 transition-transform duration-300">
+      <h3 class="text-base sm:text-lg font-semibold">30 Days Returns</h3>
+      <p class="text-gray-600 text-sm sm:text-base">For an Exchange Product</p>
+    </div>
+
+    <!-- 24/7 Support -->
+    <div class="group flex flex-col items-center space-y-3 p-6 border rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-2 bg-white">
+      <img src="./src/assets/customer.png" alt="24/7 Support" class="w-12 sm:w-14 group-hover:scale-110 transition-transform duration-300">
+      <h3 class="text-base sm:text-lg font-semibold">24/7 Support</h3>
+      <p class="text-gray-600 text-sm sm:text-base">Contact us Anytime</p>
+    </div>
+
+  </section>
+       <!--  -->
+      <!-- design to empower section start -->
+       <section class="my-10">
+      <div class="grid md:grid-cols-2 items-stretch">
+        <div
+          class="space-y-3 bg-[#F3F3F3] p-6 lg:p-[100px] text-center md:text-left"
+        >
+          <h3 class="text-[#757575]">About Us</h3>
+          <h1 class="text-5xl font-bold">
+            Designed to Empower, <br />
+            Crafted to Last
+          </h1>
+          <p class="text-[#757575]">
+            At Modevo, we blend timeless design with modern flair — <br />
+            creating pieces that inspire confidence, celebrate individuality,
+            <br />
+            and redefine everyday elegance. From detail to silhouette, every
+            <br />
+            piece tells a story of quality and character.
+          </p>
+          <button
+            class="p-4 text-2xl font-semibold border-2 mt-4 cursor-pointer hover:text-gray-500"
+          >
+            EXPLORE MORE
+          </button>
+        </div>
+        <div>
+          <img
+            src="./img/kayan-baby-DbELahA_rrE-unsplash.jpg"
+            alt=""
+            class="w-full max-h-[600px] overflow-hidden"
+          />
+        </div>
+      </div>
+      <div
+        class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-2 mt-10 w-full"
+      >
+        <img
+          src="./img/abdullah-arain-h2HpNK2-jHU-unsplash.jpg"
+          alt=""
+          class="w-full h-[100px] object-contain"
+        />
+        <img
+          src="./img/abijith-p-reji-4oolgCZ2cXs-unsplash.jpg"
+          alt=""
+          class="w-full h-[100px] object-contain"
+        />
+        <img
+          src="img/gelu-iancu-rOE2_1ftFO0-unsplash.jpg"
+          alt=""
+          class="w-full h-[100px] object-contain"
+        />
+        <img
+          src="img/omid-armin-n_xeowqONag-unsplash.jpg"
+          alt=""
+          class="w-full h-[100px] object-contain"
+        />
+        <img
+          src="img/raychan-S182YHSuOaw-unsplash.jpg"
+          alt=""
+          class="w-full h-[100px] object-contain"
+        />
+        <img
+          src="img/tamara-govedarovic-pY2fpwT3wiU-unsplash.jpg"
+          alt=""
+          class="w-full h-[100px] object-contain"
+        />
+      </div>
+    </section>
+      <!-- design to empower section end -->
+      
+       <!-- deal of the day section start -->
+        <section>
+    <div class="">
+      <div class="max-w-[1320px] m-auto px-4 items-center bg-[#fff] py-10">
+        <div class="w-7/12 m-auto text-center">
+          <h4 class="text-[18px] text-[#757575]">Today Deal</h4>
+          
+          <h2 class="text-[40px] font-medium text-[#222222]">Deal of the day</h2>
+          <p class="text-[#757575] text-[18px] pt-3">Limited-time styles at unbeatable prices, Shop today’s hottest picks
+            before they’re gone!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="max-w-[1320px] mx-auto px-4 pb-6 pt-2  bg-white ">
+      <div class="flex gap-4">
+
+        <div class="h-[624px] w-7/12 bg-amber-300 relative overflow-hidden">
+          <img src="img/donuts-on-blue-background-free-photo.webp" class="h-full w-full object-cover" alt="">
+
+          <div class="absolute top-0/4 left-8 w-5/12 bg-opacity-70 p-6 rounded-md">
+            <h4 class="text-[18px] text-[#222222] mb-2">Flat 20% Discount</h4>
+            <p class="text-[#222222] text-[24px] mb-2">Don’t Miss Today’s Exclusive Picks</p>
+            <span class="text-[1 8px] font-semibold  text-gray-700 mb-4 block">Casual, cool, and always in style. </span>
+            <button class="text-[black] bg-amber-50 px-4 py-2 rounded transition hover:bg-[#7676] duration-300 hover:text-[#fff]">SHOP NOW  <i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+
+        <div class="flex flex-col h-[610px] w-6/12 gap-4 relative">
+          <img src="img/istockphoto-1220774733-1024x1024.jpg" class="h-1/2 w-full object-cover" alt="">
+          <img src="img/istockphoto-692840848-1024x1024.jpg" class="h-1/2 w-full object-cover" alt="">
+          <div class="absolute top-0/4 left-8 w-6/12 bg-opacity-70 p-6 rounded-md">
+            <h4 class="text-[18px] text-[#222222] mb-2">Flat 20% Discount</h4>
+            <p class="text-[#222222] text-[24px] mb-2">Don’t Miss Today’s Exclusive Picks</p>
+            <span class="text-[1 8px] font-semibold  text-gray-700 mb-4 block">Casual, cool, and always in style. </span>
+            <button class="text-[black] bg-amber-50 px-4 py-2 rounded transition hover:bg-[#7676] duration-300 hover:text-[#fff]">SHOP NOW  <i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+          <div class="absolute top-2/4 left-8 w-6/12 bg-opacity-70 p-6 rounded-md">
+            <h4 class="text-[18px] text-[#222222] mb-2">Flat 20% Discount</h4>
+            <p class="text-[#222222] text-[24px] mb-2">Don’t Miss Today’s Exclusive Picks</p>
+            <span class="text-[1 8px] font-semibold text-gray-700 mb-4 block">Casual, cool, and always in style. </span>
+            <button class="text-[black] bg-amber-50  px-4 py-2 rounded transition hover:bg-[#7676] duration-300 hover:text-[#fff]">SHOP NOW  <i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+       <!-- deal of the day section end -->
+       <!-- exclusive member section start -->
+        <section class="bg-[#515050]">
+  <div class="max-w-[1320px] mx-auto">
+    <div class="flex py-[20px] justify-center gap-4 items-center">
+      <p class="font-bold text-[#FEFEFE] font-jost">
+        Exclusive Member - plus 8% reward and free shipping
+      </p>
+      <button class="border py-[10px] px-[20px] bg-[#FEFEFE] text-[#222222]">
+        SHOP NOW
+      </button>
+    </div>
+  </div>
+</section>
+
+
+  <section class="mt-[50px] text-center relative">
+  
+  <div class="relative w-full h-[500px] rounded-lg overflow-hidden">
+   
+    <img
+      src="./img/jorna.webp"
+      alt="Banner"
+      class="w-full h-full object-cover"
+    />
+
+    
+    <div class="absolute inset-0 bg-black/40"></div>
+
+    
+    <div
+      class="absolute inset-0 flex flex-col justify-center items-center text-white px-4"
+    >
+      <h1
+        class="text-4xl md:text-6xl font-jost font-semibold leading-tight"
+      >
+        Fresh Looks For <br /> Sunny Days
+      </h1>
+      <p class="mt-4 text-sm md:text-base max-w-2xl">
+        From breezy suits to playful sets — this season is all about feeling
+        good and looking better. Step into Spring/Summer with pieces that
+        radiate confidence, color, and comfort.
+      </p>
+      <button
+        class="mt-6 bg-white text-[#222] font-jost font-medium py-2 px-6 rounded hover:bg-[#f3f3f3] transition"
+      >
+        SHOP NOW
+      </button>
+    </div>
+  </div>
+</section>
+
+
+       <!-- exclusive member section end -->
+       <!-- latest news and blogs section start -->
+        <section class="bg-white max-w-6xl mx-auto px-4 py-16">
+    <!-- Section Title -->
+    <div class="text-center mb-12">
+      <h2 class="text-[#222222] font-[500] text-[40px]! text-3xl md:text-4xl mb-2">Our Latest News & Blogs</h2>
+      <p class="text-[#757575] font-[400] text-[18px] max-w-2xl mx-auto">
+        Stay inspired with trend stories, expert styling tips, and fresh fashion insights — all curated just for you.
+      </p>
+    </div>
+
+    <!-- Blog Grid -->
+    <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+      
+      <!-- Blog Card 1 -->
+      <div class="border rounded-xl overflow-hidden shadow-sm hover:shadow-md transition duration-300 border-none">
+        <div class="relative">
+          <img src="./img/one.jpg" 
+               alt="Effortless Style Made Easy" 
+               class="w-full h-64 object-cover" />
+          <div class="absolute top-4 left-4 bg-white text-black text-center  px-4 py-2 rounded shadow">
+            <p class="text-xs font-semibold leading-tight">28<br><span class="text-black ">JAN</span></p>
+            <div class="w-[20px] border-b-2 text-black absolute left-[32%] top-[50%] z-100"></div>
+          </div>
+        </div>
+        <div class="pb-20 pt-10 pl-10 pr-10 bg-[#F3F3F3]">
+          <p class="text-sm text-[#B3404A] text-[12px] font-[500] mb-1">NEWS</p>
+          <h3 class="text-xl text-[#222222] font-[500] text-[24px] mb-2">Effortless Style Made Easy</h3>
+          <p class="text-sm text-[#222222] font-[500] text-[12px] mb-3 flex items-center gap-2">
+            <i class="fa-solid fa-user text-[#222222]"></i>
+            By: Michell Kharesan
+          </p>
+          <p class="text-[#757575] font-[400] text-[16px] mb-4">Look stylish with minimal effort using versatile basics perfect for everyday wear.</p>
+          <a href="#" class="text-[#222222] font-[500] text-[14px] underline">READ MORE</a>
+        </div>
+      </div>
+
+      <!-- Blog Card 2 -->
+      <div class="border rounded-xl overflow-hidden shadow-sm hover:shadow-md transition duration-300 border-none">
+        <div class="relative">
+          <img src="./img/two.jpg" 
+               alt="Oversized Denim Looks Are In" 
+               class="w-full h-64 object-cover" />
+          <div class="absolute top-4 left-4 bg-white text-black text-center px-4 py-2 rounded shadow">
+            <p class="text-xs font-semibold leading-tight">28<br><span class="text-black">JAN</span></p>
+            <div class="w-[20px] border-b-2 text-black absolute left-[32%] top-[50%] z-100"></div>
+
+          </div>
+        </div>
+        <div class="pb-20 pt-10 pl-10 pr-10 bg-[#F3F3F3]">
+          <p class="text-sm text-[#B3404A] text-[12px] font-[500] mb-1">NEWS</p>
+          <h3 class="text-xl text-[#222222] font-[500] text-[24px] mb-2">Oversized Denim Looks Are In</h3>
+          <p class="text-sm text-[#222222] font-[500] text-[12px] mb-3 flex items-center gap-2">
+            <i class="fa-solid fa-user text-[#222222]"></i>
+            By: Michell Kharesan
+          </p>
+          <p class="text-[#757575] font-[400] text-[16px] mb-4">From jackets to shirts, oversized pieces bring comfort and a modern edge to your wardrobe.</p>
+          <a href="#" class="text-[#222222] font-[500] text-[14px] underline">READ MORE</a>
+        </div>
+      </div>
+
+      <!-- Blog Card 3 -->
+      <div class="border rounded-xl overflow-hidden shadow-sm hover:shadow-md transition duration-300 border-none">
+        <div class="relative">
+          <img src="./img/three.jpg" 
+               alt="The Power Of Mini Bags" 
+               class="w-full h-64 object-cover" />
+          <div class="absolute top-4 left-4 bg-white text-black text-center px-4 py-2 rounded shadow">
+            <p class="text-xs font-semibold leading-tight">28<br><span class="text-black">JAN</span></p>
+           <div class="w-[20px] border-b-2 text-black absolute left-[32%] top-[50%] z-100"></div>
+          </div>
+        </div>
+        <div class="pb-18 pt-12 pl-12 pr-12 bg-[#F3F3F3]">
+          <p class="text-sm text-[#B3404A] text-[12px] font-[500] mb-1">NEWS</p>
+          <h3 class="text-xl text-[#222222] font-[500] text-[24px] mb-2">The Power of Mini Bags</h3>
+          <p class="text-sm text-[#222222] font-[500] text-[12px] mb-3 flex items-center gap-2">
+            <i class="fa-solid fa-user text-[#222222]"></i>
+            By: Michell Kharesan
+          </p>
+          <p class="text-[#757575] font-[400] text-[16px] mb-4">Small in size, big on impact — mini bags are the ultimate accessory to complete your look.</p>
+          <a href="#" class="text-[#222222] font-[500] text-[14px] underline">READ MORE</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+       <!-- latest news and blogs section end -->
+        <!-- testimonial section start -->
+         <section class="max-w-[1320px] mx-auto py-6">
+        <div class="">
+            <h6 class="">Testimonial</h6>
+        </div>
+        <div class=" flex flex-col md:flex-row justify-between items-start md:items-center mt-5 gap-4">
+            <h2 class="text-[30px] md:text-[40px] font-medium leading-snug">What our customers say</h2>
+            <img src="./img/slide.png" alt="" class="w-[120px] h-[35px] md:w-[135px] md:h-[40px] object-contain">
+
+        </div>
+        <div class="  justify-between mt-8  grid sm:grid-cols-2 lg:grid-cols-3 gap-10">
+
+            <div class="relative bg-gray-200 p-6 rounded-lg shadow-sm cursor-grab ">
+                <div class="flex items-center justify-between">
+                    <div class="">
+                        <h3 class="text-xl text-[24px] font-medium ">John Carter</h3>
+                        <p class="text-gray-700 text-sm md:text-base ">Creative Director</p>
+                    </div>
+                    <img src="./img/coma.png" alt="" class="w-8 h-8">
+                </div>
+                <hr class="my-5 border-black-300 ">
+
+                <p class="text-gray-800 text-sm md:text-base">"Stylish, comfortable, and just right." I’ve never had clothes that feel this good and look this
+                    sharp.
+                    Modevo totally nailed it.</p>
+                <div class="absolute left-6 -bottom-3 w-[40px] h-[40px]">
+                     <div
+            class="w-0 h-0 border-l-[16px] border-l-transparent border-r-[16px] border-r-transparent border-t-[16px] border-t-gray-300 drop-shadow-md">
+          </div>
+                </div>
+            </div>
+            <div class=" relative bg-gray-200 p-6 rounded-lg shadow-sm cursor-grab ">
+                <div class="flex items-center justify-between">
+                    <div class="">
+                        <h3 class="text-xl font-semibold ">Emily Green</h3>
+                        <p class="text-gray-700 text-sm md:text-base ">Fashion Blogger</p>
+                    </div>
+                    <img src="./img/coma.png" alt="" class="w-8 h-8">
+                </div>
+                <hr class="my-5 border-black-300 ">
+
+                <p class="text-gray-800 text-sm md:text-base">"Fashion that fits my lifestyle." I love how effortless it is to mix and match their pieces. It saves me so much time.</p>
+                <div class="absolute left-6 -bottom-3 w-[40px] h-[40px]">
+                    <div
+            class="w-0 h-0 border-l-[16px] border-l-transparent border-r-[16px] border-r-transparent border-t-[16px] border-t-gray-300 drop-shadow-md">
+          </div>
+                </div>
+            </div>
+            <div class="relative bg-gray-200 p-6 rounded-lg shadow-sm cursor-grab ">
+                <div class="flex items-center justify-between">
+                    <div class="">
+                        <h3 class="text-xl font-semibold ">Sophia Turner</h3>
+                        <p class="text-gray-700 text-sm md:text-base">Marketing Consultant</p>
+                    </div>
+                    <img src="./img/coma.png" alt="" class="w-8 h-8">
+                </div>
+                <hr class="my-5 border-black-300 ">
+
+                <p class="text-gray-800 text-sm md:text-base">"My go-to for modern essentials." Everything fits perfectly and feels premium. The details really make the difference!</p>
+                 <div class="absolute left-6 -bottom-3 w-[40px] h-[40px]">
+          <div
+            class="w-0 h-0 border-l-[16px] border-l-transparent border-r-[16px] border-r-transparent border-t-[16px] border-t-gray-300 drop-shadow-md">
+          </div>
+        </div>
+            </div>
+        </div>
+
+        <div class="flex  mt-[20px] ">
+            <img src="./img/profile.jpg" alt=""
+                class="w-[80px] h-[80px] rounded-[50%] bg-cover mt-[10px] ml-[10px] lg:mr-[400px] ">
+            <img src="./img/profiletwo.jpg" alt=""
+                class="w-[80px] h-[80px] rounded-[50%] bg-cover mt-[10px] ml-[10px] lg:mr-[400px] ">
+            <img src="./img/profilethree.jpg" alt="" class="w-[80px] h-[80px] rounded-[50%] bg-cover mt-[10px] ml-[10px] ">
+        </div>
+
+        <div class="text-center mt-16 space-y-6">
+            <h2 class="text-[28px] md:text-[48px] font-medium leading-tight">Stay Connected with Vereva</h2>
+            <p class="text-[16px] md:text-[18px] text-gray-700 max-w-[520px] mx-auto">Be the first to know about new arrivals,
+                exclusive offers, and
+                style updates — straight to your inbox.</p>
+
+            <form class="flex flex-col sm:flex-row justify-center items-center mx-auto border border-gray-300 shadow-sm bg-gray-50 w-full max-w-[500px] rounded-md overflow-hidden mt-4">
+                <input type="email" placeholder="Enter Your Email Address"
+                    class="flex-grow px-4 py-3 text-gray-700 placeholder-gray-400 bg-gray-50 focus:outline-none w-full sm:w-auto" />
+                <button type="submit"
+                    class="w-full sm:w-auto px-6 py-3 bg-gray-900 text-white font-semibold tracking-wide hover:bg-gray-800 transition">
+                    SUBSCRIBE
+                </button>
+            </form>
+        </div>
+    </section>
+        <!-- testimonial section end -->
+       <!-- footer part start -->
+        <section>
+        <div class="max-w-[1320px] mx-auto">
+            <!-- img bart start -->
+            <div>
+                <div class="flex  flex-wrap justify-center lg:justify-between">
+                    <img src="./img//footerimg.png" alt="">
+                    <img src="./img//footerimg.png" alt="">
+                    <img src="./img//footerimg.png" alt="">
+                    <img src="./img//footerimg.png" alt="">
+                    <img src="./img//footerimg.png" alt="">
+                </div>
+            </div>
+            <!-- img part end -->
+
+            <!-- footer part start -->
+            <div class="pt-[70px] flex flex-wrap">
+                <div class="lg:w-[30%] md:w-[50%] sm:w-[50%] w-full">
+                    <div class="pt-3">
+                        <div><img src="./img//logofooter.png" alt="">
+                        </div>
+                        <p class="py-[26px]">Where modern fashion meets timeless style. We’re committed to delivering
+                            quality, comfort, and confidence — one piece at a time.</p>
+                        <div>
+                            <div class="pt-[30px]">
+                                <div class="flex space-x-2">
+                                    <!-- Instagram -->
+                                    <a href="#"
+                                        class="bg-black text-white w-12 h-12 rounded-full flex justify-center items-center hover:bg-gray-800 transition">
+                                        <i class="fa-brands fa-instagram text-xl"></i>
+                                    </a>
+
+                                    <!-- Twitter -->
+                                    <a href="#"
+                                        class="bg-black text-white w-12 h-12 rounded-full flex justify-center items-center hover:bg-gray-800 transition">
+                                        <i class="fa-brands fa-twitter text-xl"></i>
+                                    </a>
+
+                                    <!-- LinkedIn -->
+                                    <a href="#"
+                                        class="bg-black text-white w-12 h-12 rounded-full flex justify-center items-center hover:bg-gray-800 transition">
+                                        <i class="fa-brands fa-linkedin-in text-xl"></i>
+                                    </a>
+
+                                    <!-- YouTube -->
+                                    <a href="#"
+                                        class="bg-black text-white w-12 h-12 rounded-full flex justify-center items-center hover:bg-gray-800 transition">
+                                        <i class="fa-brands fa-youtube text-xl"></i>
+                                    </a>
+
+                                    <!-- Facebook -->
+                                    <a href="#"
+                                        class="bg-black text-white w-12 h-12 rounded-full flex justify-center items-center hover:bg-gray-800 transition">
+                                        <i class="fa-brands fa-facebook-f text-xl"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-[15%] md:w-[25%] sm:w-[25%] w-full">
+                    <h3 class="text-[20px] font-medium">Shop Highlights</h3>
+                    <ul class="pt-[20px] flex flex-col gap-[7px]">
+                        <li>Women</li>
+                        <li>Men</li>
+                        <li>Accessories</li>
+                        <li>Bag</li>
+                        <li>Shoes</li>
+                        <li>Kids</li>
+                    </ul>
+                </div>
+                <div class="lg:w-[15%] md:w-[25%] sm:w-[25%] w-full">
+                    <h3 class="text-[20px] font-medium">Quick Links</h3>
+                    <ul class="pt-[20px] flex flex-col gap-[7px]">
+                        <li>Home</li>
+                        <li>Shop</li>
+                        <li>Product</li>
+                        <li>Blog</li>
+                        <li>New Arrivals</li>
+                    </ul>
+                </div>
+                <div class="lg:w-[20%] md:w-[30%] sm:w-[30%] w-full">
+                     <h3 class="text-[20px] font-medium">Customer Services</h3>
+                    <ul class="pt-[20px] flex flex-col gap-[7px]">
+                        <li>My Account</li>
+                        <li>Track Your Order</li>
+                        <li>Return</li>
+                        <li>FAQ</li>
+                        <li>Privacy Policy</li>
+                    </ul>
+                </div>
+                <div class="lg:w-[20%]">
+                     <h3 class="text-[20px] font-medium">Contact Info</h3>
+                    <ul class="pt-[20px] flex flex-col gap-[7px]">
+                        <li>Phone: +01 824 75849</li>
+                        <li>Address: Lorem ipsum dolor set </li>
+                        <li>Email: vereva@domain.com</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+       <!-- footer part end -->
+  </body>
+</html>
